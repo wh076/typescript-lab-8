@@ -1,3 +1,7 @@
+// ЗАДАНИЕ 4. Иммутабельные операции с массивами.
+// addTag добавляет метку, removeTag удаляет метку.
+// mergeTags объединяет массивы без повторений.
+// Исходные массивы не изменяются, создаются новые.
 export function addTag(tags: readonly string[], tag: string): string[] {
   if (tags.includes(tag)) {
     return [...tags];
