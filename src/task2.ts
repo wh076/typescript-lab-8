@@ -1,3 +1,8 @@
+// ЗАДАНИЕ 2. Кортежи и enum.
+// RGBColor хранит три числовых канала цвета.
+// enum ColorName задаёт названия цветов.
+// rgbToHex преобразует RGB в шестнадцатеричный формат.
+// RangeError сообщает о недопустимом значении канала.
 export type RGBColor = [number, number, number];
 
 export enum ColorName {
