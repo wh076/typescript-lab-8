@@ -1,3 +1,8 @@
+// ЗАДАНИЕ 1. Функции и перегрузки.
+// formatInput принимает число, строку или дату.
+// Число округляется до 2 знаков, у строки убираются
+// пробелы по краям, дата переводится в ISO-формат.
+// typeof определяет тип, never проверяет полноту обработки.
 export function formatInput(value: number): string;
 export function formatInput(value: string): string;
 export function formatInput(value: Date): string;
