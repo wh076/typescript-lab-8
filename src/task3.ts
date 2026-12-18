@@ -1,3 +1,7 @@
+// ЗАДАНИЕ 3. Проверка UUID.
+// UserId — специальный тип идентификатора пользователя.
+// isUserId проверяет UUID с помощью регулярного выражения.
+// После успешной проверки можно получить профиль пользователя.
 export type UserId = string & { readonly brand: unique symbol };
 
 export function isUserId(value: unknown): value is UserId {
